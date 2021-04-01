@@ -3,22 +3,23 @@ Assuming you have `rzub.jar`, `settings.json` and `access.json` in same location
 **Linux**:
 ```shell
 chmod +x rzub.jar # Only one time after each update is enough. Maekes it executable.
-./rzub.jar --server.port=9000
+./rzub.jar
 ```
 
 **Windows** (also works on Linux):
 ```
-java -jar rzub.jar --server.port=9000
+java -jar rzub.jar
 ```
 
 ### Arguments:
 
-You can replace `9000` with any port of your choice.
+You can pass server port like ` --server.port=9000`. Replace `9000` with any port of your choice.
 
 If your settings.json file is not in same location, you can pass the location like: `--rzub.conf.settings=/path/to/settings.json`
 
 If your access.json file is not in same location, you can pass the location like: `--rzub.conf.access=/path/to/access.json`
 
+If you want to change logging directory, try: `--logging.file.name:/path/to/folder/rzub.log`
 
 ### Detaching from process (optional)
 
