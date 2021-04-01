@@ -25,6 +25,6 @@ If you want to change logging directory, try: `--logging.file.name:/path/to/fold
 
 There are several ways to detach from a running process in a Linux box. You may use `screen` sessions for example, you can use a docker container, or you may want to consider installing your apps as a service. That way you will be able to run commands such as `service appname stop|start|reload`
 
-If you are running on a Linux box and you want to create service for RZUB, see ([this](https://github.com/sepehr-gh/systemd-builder) shell that I wrote or read about `systemd`.
+If you are running on a Linux box and you want to create service for RZUB, see [this shell script](https://github.com/sepehr-gh/systemd-builder) that I wrote or read about `systemd` by yourself. But here is what you can do with my script:
 
 ![](https://i.ibb.co/vsRrr5M/Screenshot-20210401-083824.png)
