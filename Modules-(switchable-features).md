@@ -1,0 +1,8 @@
+### analytics
+For the current version, I encourage everyone to keep this module to `false` in their configuration file. In future releases, there will be a web panel for RZUB that provides analytics data of servers. If you leave the value to `true`, this data will be collected but will never be used.
+
+### welcome
+By having this module enabled, new members will get direct message from your bot. The message data is configurable through `settings.json`
+
+### access grant
+This module allows users to gain certain roles and access to the Discord server by typing a specific message or text input. If you set up the channel ID for the "access grant" feature, it will work automatically and does not require the switch to be on or off. 
