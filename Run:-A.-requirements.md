@@ -1,3 +1,5 @@
+List of what you need in order to run and possibly even build RZUB:
+
 - Java 8+ installed on your system
 - Apache maven **(only if you want to build from scratch)**
 
