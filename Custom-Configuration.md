@@ -18,4 +18,4 @@ For such purpose, you can edit this configuration under `custom` field in **sett
 
 ```
 
-With such configuration, bot will avoid banning the clients that have already spent 5 hours of play time in any of your servers (its not a sum. for comparison we use the server that client has used the most)
+With such configuration, bot will avoid banning the clients that have already spent 5 hours of play time in any of your servers (its not a sum. for comparison we use the server that client has used the most). Note that you can completely turn off this feature by setting `client-date-sensitive` value to `false`.
