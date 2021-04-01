@@ -9,5 +9,6 @@ Welcome to the RZUB wiki!
   - [Run](https://github.com/repz-cmod/rzub/wiki/Run-RZUB) *
   - [Setup IW4MAdmin Remote Control](https://github.com/repz-cmod/rzub/wiki/Setup-IW4MAdmin-Remote-Control) *
 - [Plugins](https://github.com/repz-cmod/rzub/wiki/Plugins) *
+- [Custom Configuration](https://github.com/repz-cmod/rzub/wiki/Custom-Configuration)
 - [Commands](https://github.com/repz-cmod/rzub/wiki/Commands)
 - [Modules (switchables)](https://github.com/repz-cmod/rzub/wiki/Modules-(switchable-features))
