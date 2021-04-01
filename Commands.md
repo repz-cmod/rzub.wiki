@@ -13,3 +13,4 @@ Here is a list of available discord commands:
 | !servers 	 | Returns lists of server to be used to fill <ServerId> in other commands                  |                    	              |
 | !register  | Sends user instrcution to match their discord to the game. (Only supports iw4x and T6)   |                    	              |
 | !whitelist | Adds an IW4MAdmin client id to whitelist for ipb and ipb2                                |  `!whitelist help` to see full    |
+| !iwlogin   | Logging the bot into the IW4MAdmin using client id of account created for bot            |  `!!iwlogin <clientId> <password>`|
