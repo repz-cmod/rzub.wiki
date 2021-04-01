@@ -23,7 +23,6 @@ Base configuration of the bot
 - `discord -> token`: bot token on discord
 - `discord -> channels -> access-grant`: ID of the channel used for "access grant" feature (see modules; this can be disabled, empty value will also work)
 - `security -> token`: setup a token here to be used in plugins in order to keep the bot safe from being abused by invalid IP-Range bans and tracking information
-- `switches -> ipb-client-date-sensitive`: if enabled, IP-Range and IP-Region bans will ensure the client to be banned has more than 7 hours of playtime
 
 
 #### access.json
