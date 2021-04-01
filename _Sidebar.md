@@ -1,4 +1,5 @@
 ## Table of contents
+- [Home](https://github.com/repz-cmod/rzub/wiki)
 - [Features](https://github.com/repz-cmod/rzub/wiki/Features)
 - Setup and Run:
   - [Requirements](https://github.com/repz-cmod/rzub/wiki/Setup-Requirements) *
