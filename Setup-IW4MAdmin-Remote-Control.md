@@ -1,3 +1,3 @@
 If you want to be able to make **execute commands through discord** or **enable the donator slot reserve** you first have to create a new account (guid) for a game (let's say IW4X) and then give this account moderator/administrator access in IW4MAdmin.
 
-Then, go to the game and type `!rt`. It will give you an ID and a token. As the server owner (`management` role ID), go to your Discord server and enter `!iwlogin <clientId> <password>` (without <>). Your bot is now logged into IW4MAdmin and is ready to execute automatic or manual commands from Discord.
+Then, go to the game and type `!rt`. It will give you an ID and a token. Now come back to discord and in a private channel (accessed by no one but the server owner) enter `!iwlogin <clientId> <password>` (without <>). Your bot is now logged into IW4MAdmin and is ready to execute automatic or manual commands from Discord.
