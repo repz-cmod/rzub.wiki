@@ -1,6 +1,6 @@
 List of Discord-exclusive features:
 
-- Automatic welcome message for new users that join the Discord server(can be disabled)
+- Automatic welcome message for new users that join the Discord server (can be disabled)
 - Channel cleaner command
 - Update bot activity with server info
 - Help command that provides list of commands
