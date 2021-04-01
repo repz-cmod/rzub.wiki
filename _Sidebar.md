@@ -1,4 +1,4 @@
-## Ordered Pages
+## Table of contents
 - [Features](https://github.com/repz-cmod/rzub/wiki/Features)
 - Setup and Run:
   - [Requirements](https://github.com/repz-cmod/rzub/wiki/Setup-Requirements) *
