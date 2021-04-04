@@ -2,7 +2,7 @@ Assuming you have `rzub.jar`, `settings.json` and `access.json` in same location
 
 **Linux**:
 ```shell
-chmod +x rzub.jar # Only one time after each update is enough. Maekes it executable.
+chmod +x rzub.jar # Only one time after each update is enough. Makes it executable.
 ./rzub.jar
 ```
 
