@@ -9,5 +9,4 @@
 - [Plugins](https://github.com/repz-cmod/rzub/wiki/Plugins) *
 - [Custom Configuration](https://github.com/repz-cmod/rzub/wiki/Custom-Configuration)
 - [Commands](https://github.com/repz-cmod/rzub/wiki/Commands)
-- [Commands Alias](https://github.com/repz-cmod/rzub/wiki/Command-Alias)
 - [Modules (switchables)](https://github.com/repz-cmod/rzub/wiki/Modules-(switchable-features))
